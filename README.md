@@ -38,6 +38,7 @@ The hypothesis posits that the sole fundamental drive of conscious informational
 <!-- After publishing on LessWrong, remove this comment wrapper and replace the URL below:
 - **LessWrong Essay (Author's Summary & Discussion):** https://www.lesswrong.com/posts/YOUR-POST-URL
 -->
+ https://www.lesswrong.com/posts/r2zFfNKXiPZLDyyFc/three-objective-functions-for-ai-alignment-information 
 
 ## How to Cite
 
