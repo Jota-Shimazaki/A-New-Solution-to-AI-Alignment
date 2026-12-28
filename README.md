@@ -27,8 +27,10 @@ The hypothesis posits that the sole fundamental drive of conscious informational
 ## Repository Contents
 
 - [`ai_alignment_final_manuscript_en.md`](./ai_alignment_final_manuscript_en.md) — Full English manuscript in Markdown format (v1.0)
+- [`ai_alignment_final_manuscript_jp.md`](./ai_alignment_final_manuscript_jp.md) — Full Japanese manuscript in Markdown format (v1.0)
 - [`LICENSE`](./LICENSE) — Creative Commons Attribution 4.0 International (CC BY 4.0) notice
-- **Preprint PDF (Official Archive):** Available on [Zenodo](https://doi.org/10.5281/zenodo.25691044)
+- **Preprint PDF (Official Archive in English):** Available on [Zenodo](https://doi.org/10.5281/zenodo.25691044)
+- **Preprint PDF (Official Archive in Japanese):** Available on [Zenodo](https://doi.org/10.5281/zenodo.25718497)
 
 *(Japanese and Chinese editions may be added here in future updates.)*
 
